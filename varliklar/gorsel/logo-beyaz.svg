@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1096 200" role="img" aria-label="maslak baskı">
+  <mask id="kesik" maskUnits="userSpaceOnUse" x="-10" y="-10" width="1120" height="220">
+    <rect x="-10" y="-10" width="1120" height="220" fill="#fff"/>
+    <rect x="-10" y="141" width="536" height="8" fill="#000"/>
+  </mask>
+  <g fill="none" stroke="#fff">
+    <g stroke-width="28" mask="url(#kesik)">
+      <path d="M14 200V86M14 129a29 29 0 0 1 58 0v71M72 129a29 29 0 0 1 58 0v71"/>
+      <path d="M239 86v114"/><ellipse cx="206" cy="143" rx="33" ry="43"/>
+      <path d="M345 111c-8-8-20-12-35-12-17 0-26 7-26 18 0 13 11 18 27 23 17 5 28 12 28 26 0 13-11 20-30 20-16 0-28-5-38-14"/>
+      <path d="M385 36v129c0 15 6 21 20 21h12"/>
+      <path d="M509 86v114"/><ellipse cx="476" cy="143" rx="33" ry="43"/>
+      <path d="M563 36v164"/>
+      <path d="M570 130h7v7l37-51h37l-44 57 48 57h-38l-31-40-9 11v6h-7z" fill="#fff" stroke="none"/>
+    </g>
+    <g stroke-width="9.5">
+      <path d="M693 0v157"/><ellipse cx="729" cy="99.500" rx="36" ry="53"/>
+      <path d="M865 42v115"/><ellipse cx="829" cy="99.500" rx="36" ry="53"/>
+      <path d="M952 62c-6-10-15-15-27-15-15 0-26 9-26 22 0 14 11 21 27 27 18 7 29 14 29 30 0 17-13 26-30 26-14 0-25-7-31-19"/>
+      <path d="M990 0v157M1051 42l-61 68M1011 88l46 69M1089 42v115"/>
+    </g>
+  </g>
+  <path fill="#1a9fd4" d="M688 188h101v12H688z"/><path fill="#d6107f" d="M789 188h102v12H789z"/><path fill="#f2d516" d="M891 188h101v12H891z"/><path fill="#fff" d="M992 188h102v12H992z"/>
+</svg>
